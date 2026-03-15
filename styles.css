@@ -103,6 +103,8 @@ p { margin: 0 0 14px; color: var(--muted); }
 .social-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .social-btn { cursor: default; }
 .social-btn:hover { text-decoration: none; }
+.map-embed { margin-top: 12px; overflow: hidden; border: 1px solid var(--border); }
+.map-embed iframe { display: block; }
 .list { padding-left: 20px; color: var(--muted); }
 .list li { margin-bottom: 8px; }
 .price { color: var(--text); font-size: 1.1rem; font-weight: 600; margin-top: 8px; }
